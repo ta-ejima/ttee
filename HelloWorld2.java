@@ -1,11 +1,10 @@
 //Histtory
 // 6/13 Github edit
-
 import java.util.ArrayList;
 import java.util.List;
 
-public class HelloWorld2 {
-   List<String> LIST_CITY = new ArrayList<String>;      // add 6/13 Github
+class HelloWorld2 {
+   static List<String> LIST_CITY = new ArrayList<String>();      // add 6/13 Github
    // メインメソッド（プログラムのエントリーポイント）
    public static void main(String[] args) {
        // コンソールに文字列を出力
@@ -16,9 +15,11 @@ public class HelloWorld2 {
        ddd.add("田中");
        ddd.add("鈴木");
        ddd.add("遠藤");
+       addCityList("");
        System.out.println(ddd);
    }
-   private addCityList(String city){ // add 6/13 Github
+   private static void addCityList(String city){ // add 6/13 Github
+        LIST_CITY.add(city);
    }
    @Override
    public String toString() {
